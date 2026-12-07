@@ -22,10 +22,24 @@
 
 ## Tools
 
+<p align="center">
+  <a href="https://github.com/milakorn69/release-watch"><img src="media/tools/badge-release-watch.svg" width="48" alt="release-watch"></a>
+  <a href="https://github.com/milakorn69/lava-stake-watch"><img src="media/tools/badge-lava-stake-watch.svg" width="48" alt="lava-stake-watch"></a>
+  <a href="https://github.com/milakorn69/cosmovisor-prep"><img src="media/tools/badge-cosmovisor-prep.svg" width="48" alt="cosmovisor-prep"></a>
+  <a href="https://mrs-ml.website"><img src="media/tools/badge-mrs-ml-website.svg" width="48" alt="mrs-ml.website"></a>
+</p>
+
+<p align="center"><sub>Watch · Guard · Prepare · Serve</sub></p>
+
 Small, single-purpose tools I run for my own infrastructure and publish as they are.
 
-- **[release-watch](https://github.com/milakorn69/release-watch)** watches node releases and on-chain upgrade plans and sends a Telegram alert before an upgrade height arrives.
-- **[lava-stake-watch](https://github.com/milakorn69/lava-stake-watch)** watches a Lava provider on chain and alerts on frozen and jailed chains, endpoint changes, delegations in and out, and new chain specs, with a daily rewards report.
+<p align="center">
+  <a href="https://github.com/milakorn69/release-watch"><img src="media/tools/release-watch.svg" width="49%" alt="release-watch: node releases and on-chain upgrade plans, flagged in Telegram before the upgrade height"></a>
+  <a href="https://github.com/milakorn69/lava-stake-watch"><img src="media/tools/lava-stake-watch.svg" width="49%" alt="lava-stake-watch: frozen and jailed chains, endpoints, delegations and a daily rewards report for a Lava provider"></a>
+  <a href="https://github.com/milakorn69/cosmovisor-prep"><img src="media/tools/cosmovisor-prep.svg" width="49%" alt="cosmovisor-prep: the next Cosmos SDK upgrade binary in place and checked before the height, without running it"></a>
+  <a href="https://mrs-ml.website"><img src="media/tools/mrs-ml-website.svg" width="49%" alt="mrs-ml.website: live relays, health and networks of the MrsML provider, and how to delegate LAVA"></a>
+</p>
+
 
 ## Delegate LAVA
 
