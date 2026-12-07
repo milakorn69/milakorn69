@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" role="img" aria-label="release-watch: Node releases and on-chain upgrade plans, flagged in Telegram before the height.">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" role="img" aria-label="release-watch: Node releases and on-chain upgrade plans, flagged in Telegram before the height.">
 <defs>
   <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#B87333"/><stop offset="1" stop-color="#EDBA7C"/></linearGradient>
   <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#D69A52" stop-opacity="0"/><stop offset=".5" stop-color="#D69A52"/><stop offset="1" stop-color="#D69A52" stop-opacity="0"/></linearGradient>
   <radialGradient id="halo"><stop offset="0" stop-color="#B87333" stop-opacity=".22"/><stop offset="1" stop-color="#B87333" stop-opacity="0"/></radialGradient>
-  <clipPath id="c"><rect width="440" height="250" rx="14"/></clipPath>
+  <clipPath id="c"><rect width="560" height="210" rx="14"/></clipPath>
 </defs>
 <style>
   .flow{stroke-dasharray:4 10;animation:flow 2.4s linear infinite}
-  .run{offset-path:path('M28 178 H130 L150 160 H250 L270 178 H412');animation:run 6s ease-in-out infinite}
+  .run{offset-path:path('M28 160 H200 L216 146 H340 L356 160 H532');animation:run 6s ease-in-out infinite}
   .blink{animation:blink 2.6s ease-in-out infinite}
   .drop{animation:drop 2.6s ease-in-out infinite}
   @keyframes flow{to{stroke-dashoffset:-28}}
@@ -17,22 +17,22 @@
   @media (prefers-reduced-motion:reduce){.flow,.run,.blink,.drop{animation:none}}
 </style>
 <g clip-path="url(#c)">
-  <rect width="440" height="250" fill="#0A0908"/>
-  <g stroke="#1A1613" stroke-width="1" opacity=".55"><path d="M20 0 V250" /><path d="M40 0 V250" /><path d="M60 0 V250" /><path d="M80 0 V250" /><path d="M100 0 V250" /><path d="M120 0 V250" /><path d="M140 0 V250" /><path d="M160 0 V250" /><path d="M180 0 V250" /><path d="M200 0 V250" /><path d="M220 0 V250" /><path d="M240 0 V250" /><path d="M260 0 V250" /><path d="M280 0 V250" /><path d="M300 0 V250" /><path d="M320 0 V250" /><path d="M340 0 V250" /><path d="M360 0 V250" /><path d="M380 0 V250" /><path d="M400 0 V250" /><path d="M420 0 V250" /><path d="M0 20 H440" /><path d="M0 40 H440" /><path d="M0 60 H440" /><path d="M0 80 H440" /><path d="M0 100 H440" /><path d="M0 120 H440" /><path d="M0 140 H440" /><path d="M0 160 H440" /><path d="M0 180 H440" /><path d="M0 200 H440" /><path d="M0 220 H440" /><path d="M0 240 H440" /></g>
-  <rect x="110" y="0" width="220" height="1" fill="url(#edge)"/>
+  <rect width="560" height="210" fill="#0A0908"/>
+  <g stroke="#1A1613" stroke-width="1" opacity=".55"><path d="M20 0 V210" /><path d="M40 0 V210" /><path d="M60 0 V210" /><path d="M80 0 V210" /><path d="M100 0 V210" /><path d="M120 0 V210" /><path d="M140 0 V210" /><path d="M160 0 V210" /><path d="M180 0 V210" /><path d="M200 0 V210" /><path d="M220 0 V210" /><path d="M240 0 V210" /><path d="M260 0 V210" /><path d="M280 0 V210" /><path d="M300 0 V210" /><path d="M320 0 V210" /><path d="M340 0 V210" /><path d="M360 0 V210" /><path d="M380 0 V210" /><path d="M400 0 V210" /><path d="M420 0 V210" /><path d="M440 0 V210" /><path d="M460 0 V210" /><path d="M480 0 V210" /><path d="M500 0 V210" /><path d="M520 0 V210" /><path d="M540 0 V210" /><path d="M0 20 H560" /><path d="M0 40 H560" /><path d="M0 60 H560" /><path d="M0 80 H560" /><path d="M0 100 H560" /><path d="M0 120 H560" /><path d="M0 140 H560" /><path d="M0 160 H560" /><path d="M0 180 H560" /><path d="M0 200 H560" /></g>
+  <rect x="140" y="0" width="280" height="1" fill="url(#edge)"/>
 </g>
-<rect x=".5" y=".5" width="439" height="249" rx="14" fill="none" stroke="#3A2E22"/>
+<rect x=".5" y=".5" width="559" height="209" rx="14" fill="none" stroke="#3A2E22"/>
 
 <path d="M16 34 V16 H34" fill="none" stroke="#B87333" stroke-width="1.2"/>
-<path d="M424 216 V234 H406" fill="none" stroke="#B87333" stroke-width="1.2"/>
+<path d="M544 176 V194 H526" fill="none" stroke="#B87333" stroke-width="1.2"/>
 
-<text x="28" y="44" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="11" fill="#A39B90" letter-spacing="1.4">01 / <tspan fill="#EDBA7C">WATCH</tspan></text>
-<text x="28" y="84" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="26" font-weight="600" fill="#EFEAE3" letter-spacing="-0.3">release-watch</text>
-<rect x="28" y="96" width="150" height="1" fill="url(#gold)" opacity=".7"/>
-<text x="28" y="122" font-family="'Geist','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A39B90">Node releases and on-chain upgrade plans,</text>
-<text x="28" y="140" font-family="'Geist','Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#A39B90">flagged in Telegram before the height.</text>
+<text x="28" y="40" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="11.5" fill="#A39B90" letter-spacing="1.4">01 / <tspan fill="#EDBA7C">WATCH</tspan></text>
+<text x="28" y="76" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="27" font-weight="600" fill="#EFEAE3" letter-spacing="-0.3">release-watch</text>
+<rect x="28" y="88" width="170" height="1" fill="url(#gold)" opacity=".7"/>
+<text x="28" y="113" font-family="'Geist','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A39B90">Node releases and on-chain upgrade plans,</text>
+<text x="28" y="131" font-family="'Geist','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#A39B90">flagged in Telegram before the height.</text>
 
-<g transform="translate(346 22)">
+<g transform="translate(462 20)">
   <circle cx="32" cy="32" r="40" fill="url(#halo)"/>
   <circle cx="32" cy="32" r="31" fill="none" stroke="#3A2E22" stroke-dasharray="2 5"/>
   <circle cx="32" cy="32" r="25" fill="#120F0C" stroke="#3A2E22"/>
@@ -44,13 +44,13 @@
   <circle cx="74" cy="-2" r="2" fill="#EDBA7C"/><circle cx="82" cy="8" r="1.4" fill="#6F685F"/>
 </g>
 
-<path d="M28 178 H130 L150 160 H250 L270 178 H412" fill="none" stroke="#2A2420" stroke-width="1.2"/>
-<path d="M28 178 H130 L150 160 H250 L270 178 H412" fill="none" stroke="#B87333" stroke-width="1.2" opacity=".55" class="flow"/>
+<path d="M28 160 H200 L216 146 H340 L356 160 H532" fill="none" stroke="#2A2420" stroke-width="1.2"/>
+<path d="M28 160 H200 L216 146 H340 L356 160 H532" fill="none" stroke="#B87333" stroke-width="1.2" opacity=".55" class="flow"/>
 <circle r="3" fill="#EDBA7C" class="run"/>
-<circle cx="130" cy="178" r="2.2" fill="#2A2420" stroke="#6F685F"/><circle cx="250" cy="160" r="2.2" fill="#2A2420" stroke="#6F685F"/>
-<circle cx="412" cy="178" r="2.6" fill="#3CCB4E"/>
+<circle cx="200" cy="160" r="2.2" fill="#2A2420" stroke="#6F685F"/><circle cx="340" cy="146" r="2.2" fill="#2A2420" stroke="#6F685F"/>
+<circle cx="532" cy="160" r="2.6" fill="#3CCB4E"/>
 
-<text x="28" y="221" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#EDBA7C" letter-spacing="1.4">EXPLORE REPO</text>
-<text x="141" y="221" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="13" fill="#B87333">»</text>
-<rect x="236" y="216" width="2" height="2" fill="#6F685F"/><rect x="245" y="216" width="2" height="2" fill="#6F685F"/><rect x="254" y="216" width="2" height="2" fill="#6F685F"/><rect x="263" y="216" width="2" height="2" fill="#6F685F"/><rect x="272" y="216" width="2" height="2" fill="#6F685F"/><rect x="281" y="216" width="2" height="2" fill="#6F685F"/><rect x="290" y="216" width="2" height="2" fill="#6F685F"/><rect x="299" y="216" width="2" height="2" fill="#6F685F"/><rect x="308" y="216" width="2" height="2" fill="#6F685F"/><rect x="317" y="216" width="2" height="2" fill="#6F685F"/><rect x="326" y="216" width="2" height="2" fill="#6F685F"/><rect x="335" y="216" width="2" height="2" fill="#6F685F"/><rect x="344" y="216" width="2" height="2" fill="#6F685F"/><rect x="353" y="216" width="2" height="2" fill="#6F685F"/><rect x="362" y="216" width="2" height="2" fill="#6F685F"/><rect x="371" y="216" width="2" height="2" fill="#6F685F"/><rect x="380" y="216" width="2" height="2" fill="#6F685F"/><rect x="389" y="216" width="2" height="2" fill="#6F685F"/><rect x="398" y="216" width="2" height="2" fill="#6F685F"/><rect x="407" y="216" width="2" height="2" fill="#6F685F"/>
+<text x="28" y="193" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="11.5" font-weight="600" fill="#EDBA7C" letter-spacing="1.4">EXPLORE REPO</text>
+<text x="141" y="193" font-family="'Geist Mono',ui-monospace,Consolas,Menlo,monospace" font-size="13" fill="#B87333">»</text>
+<rect x="350" y="188" width="2" height="2" fill="#6F685F"/><rect x="359" y="188" width="2" height="2" fill="#6F685F"/><rect x="368" y="188" width="2" height="2" fill="#6F685F"/><rect x="377" y="188" width="2" height="2" fill="#6F685F"/><rect x="386" y="188" width="2" height="2" fill="#6F685F"/><rect x="395" y="188" width="2" height="2" fill="#6F685F"/><rect x="404" y="188" width="2" height="2" fill="#6F685F"/><rect x="413" y="188" width="2" height="2" fill="#6F685F"/><rect x="422" y="188" width="2" height="2" fill="#6F685F"/><rect x="431" y="188" width="2" height="2" fill="#6F685F"/><rect x="440" y="188" width="2" height="2" fill="#6F685F"/><rect x="449" y="188" width="2" height="2" fill="#6F685F"/><rect x="458" y="188" width="2" height="2" fill="#6F685F"/><rect x="467" y="188" width="2" height="2" fill="#6F685F"/><rect x="476" y="188" width="2" height="2" fill="#6F685F"/><rect x="485" y="188" width="2" height="2" fill="#6F685F"/><rect x="494" y="188" width="2" height="2" fill="#6F685F"/><rect x="503" y="188" width="2" height="2" fill="#6F685F"/><rect x="512" y="188" width="2" height="2" fill="#6F685F"/>
 </svg>
