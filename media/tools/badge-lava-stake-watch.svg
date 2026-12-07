@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" role="img" aria-label="lava-stake-watch">
+<defs><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#B87333"/><stop offset="1" stop-color="#EDBA7C"/></linearGradient></defs>
+<style>
+  .flow{stroke-dasharray:4 10;animation:flow 2.4s linear infinite}
+  .run{offset-path:path('M28 178 H130 L150 160 H250 L270 178 H412');animation:run 6s ease-in-out infinite}
+  .blink{animation:blink 2.6s ease-in-out infinite}
+  .drop{animation:drop 2.6s ease-in-out infinite}
+  @keyframes flow{to{stroke-dashoffset:-28}}
+  @keyframes run{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes drop{0%,100%{transform:translateY(-2px)}50%{transform:translateY(2px)}}
+  @media (prefers-reduced-motion:reduce){.flow,.run,.blink,.drop{animation:none}}
+</style>
+<rect x=".5" y=".5" width="55" height="55" rx="10" fill="#0A0908" stroke="#3A2E22"/>
+<circle cx="28" cy="28" r="19" fill="#120F0C" stroke="#3A2E22" stroke-dasharray="2 4"/>
+<g transform="translate(11 11) scale(.53)" fill="none" stroke="url(#gold)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M32 10 L50 17 V31 C50 43 42 50 32 54 C22 50 14 43 14 31 V17 z" />
+      <path d="M21 32 C25 25 39 25 43 32 C39 39 25 39 21 32 z" />
+      <circle cx="32" cy="32" r="3.2" fill="#EDBA7C" stroke="none" class="blink"/></g>
+<circle cx="47" cy="9" r="1.6" fill="#EDBA7C"/>
+</svg>
